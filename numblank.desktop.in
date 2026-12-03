@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=numblank
+Comment=Num Lock off turns the screens off; Num Lock on turns them back on
+Exec=@BINDIR@/numblank
+Icon=video-display
+Terminal=false
+X-GNOME-Autostart-enabled=true
